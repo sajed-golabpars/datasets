@@ -1,14 +1,16 @@
 # Use LF for all text files
 * text=auto eol=lf
-
 # Windows scripts can remain CRLF if needed
 *.bat text eol=crlf
 *.cmd text eol=crlf
-
 # Binary files — never modify line endings
 *.png binary
-*.jpg binary
+*.jpg filter=lfs diff=lfs merge=lfs -text
 *.jpeg binary
 *.gif binary
 *.pdf binary
 *.ico binary
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.json filter=lfs diff=lfs merge=lfs -text
+*.txt filter=lfs diff=lfs merge=lfs -text
